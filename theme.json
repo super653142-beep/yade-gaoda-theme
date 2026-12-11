@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "unicorn_blueprint",
+  "version": "1.0.0",
+  "minAppVersion": "1.6.8",
+  "name": "独角兽蓝图",
+  "shortTag": "RX-0",
+  "subtitle": "高达蓝图 HUD · 档位联动 · NT-D 叠加氮气",
+  "description": "RX-0 独角兽高达 CAD 工程蓝图座舱：平时独角闭合，高档位（X2 / 速度推导 3 档）与氮气触发时全息扫描展开为毁灭模式 V-Fin 并点亮精神感应共振光环；支持左右分舱无遮挡布局、功率/纵向G值共用推力带与峰值保持、实车档位联动及高德导航热插拔。",
+  "author": "super653142-beep",
+  "authorUrl": "https://github.com/super653142-beep",
+  "license": "UNLICENSED",
+  "appearance": "dark",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "scifi",
+    "mechanical",
+    "navigation"
+  ],
+  "entryFile": "UnicornBlueprintTheme.swift",
+  "entry": "drawUnicornBlueprintTheme",
+  "nitroEntry": "drawUnicornBlueprintNitro",
+  "preview": "preview.jpg",
+  "assets": [
+    "assets/unicorn_closed.jpg",
+    "assets/unicorn_ntd.jpg",
+    "assets/psycho_halo.jpg"
+  ],
+  "capabilities": {
+    "reactive": true,
+    "navigation": true,
+    "mapBackdrop": true,
+    "continuousDynamic": true,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}
